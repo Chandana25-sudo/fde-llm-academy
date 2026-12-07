@@ -1,0 +1,100 @@
+# EXAMPLE GitHub Actions workflow for the Acme Support Assistant service.
+#
+# It lives here, inside the course module, so it is INERT: GitHub only runs files under
+# .github/workflows/. To use it, copy it to the CUSTOMER's repo as .github/workflows/ci.yml and
+# check every `uses:` line against the latest release (the major tags below were written from
+# memory and NOT verified while authoring this course). README section 10 explains each block.
+
+name: ci
+
+on:
+  pull_request:                 # every PR: lint + tests + OFFLINE evals. No secrets, no spend.
+  push:
+    branches: [main]            # main: also builds the image (but does not deploy)
+    tags: ["v*.*.*"]            # a version tag is the trigger for a real release
+  workflow_dispatch:            # lets a human run the live evals / a manual deploy
+
+# Least privilege: the default token can only read the repo. Jobs ask for more, explicitly.
+permissions:
+  contents: read
+
+# A newer push to the same PR cancels the older run (saves minutes, avoids stale results).
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # In real life pin third-party actions to a full commit SHA, not a movable tag.
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - name: "unit tests (FakeAnthropic, so no network, no key, no cost)"
+        run: uv run pytest -q
+      - name: "offline evals (replayed model outputs, gated on pass rate)"
+        run: uv run python evals/run_offline.py --min-pass-rate 0.90
+
+  image:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write           # only THIS job may push to the registry
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        if: github.event_name != 'pull_request'
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: deploy/Dockerfile
+          push: ${{ github.event_name != 'pull_request' }}   # PRs build but never push
+          tags: ghcr.io/${{ github.repository }}:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  deploy-staging:
+    if: github.ref == 'refs/heads/main'
+    needs: image
+    runs-on: ubuntu-latest
+    environment: staging        # secrets for staging live in the "staging" Environment
+    steps:
+      - name: roll out the new image tag to staging
+        run: 'echo "customer-specific step: kubectl set image, aws ecs update-service or gcloud run deploy"'
+
+  deploy-production:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: image
+    runs-on: ubuntu-latest
+    environment: production     # configure REQUIRED REVIEWERS on this Environment: a human approves
+    steps:
+      - name: "start the canary (5 percent of traffic), then promote or roll back (README section 11)"
+        run: 'echo "customer-specific step: shift 5 percent of traffic, watch error rate and cost, then promote"'
+
+  live-evals:
+    # Real API calls cost real money, so they never run on PRs. Manual, or nightly.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: live-evals     # holds ANTHROPIC_API_KEY, from a key with a monthly SPEND LIMIT
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - name: "live evals (small sample, hard cap on requests)"
+        run: uv run python evals/run_live.py --max-requests 200
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

@@ -1,0 +1,15 @@
+Ostrava Print s.r.o.
+IČO 12345678 · DIČ CZ12345678
+FAKTURA - DAŇOVÝ DOKLAD č. 2026/0192
+Datum vystavení: 5. 3. 2026
+Datum splatnosti: 19. 3. 2026
+Odběratel: Cedarwood Shared Services
+
+Popis                     Množství   Cena/ks         Celkem
+Tisk brožur A4 (ks)          250      48,00     12 000,00
+Vazba kroužková (ks)         250      12,50      3 125,00
+Doprava                        1     850,00        850,00
+
+Základ daně                                  15 975,00 Kč
+DPH 21 %                                      3 354,75 Kč
+Celkem k úhradě                              19 329,75 Kč

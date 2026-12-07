@@ -1,0 +1,12 @@
+Tamarind IT Services Ltd.
+INVOICE TS-8841        Date 2026-03-02       Due 2026-04-01
+Currency: USD          PO: PO-77455
+
+Description                           Qty     Unit        Amount
+Managed endpoint licences (monthly)   150     8.00      1,200.00
+Onboarding workshop (day)               2   900.00      1,800.00
+Premium support add-on                  1   450.00        450.00
+
+Subtotal                                                3,350.00
+Sales tax 6%                                              201.00
+Total due                                               3,551.00

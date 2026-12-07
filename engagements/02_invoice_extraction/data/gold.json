@@ -1,0 +1,368 @@
+{
+  "inv_01": {
+    "vendor_name": "Fernwood Office Supply, Inc.",
+    "invoice_number": "FW-20318",
+    "invoice_date": "2026-03-14",
+    "due_date": "2026-04-13",
+    "currency": "USD",
+    "po_number": "PO-77412",
+    "line_items": [
+      {
+        "description": "Copy paper, 500 sh (case)",
+        "quantity": "12",
+        "unit_price": "38.50",
+        "amount": "462.00"
+      },
+      {
+        "description": "Ballpoint pens, box of 50",
+        "quantity": "6",
+        "unit_price": "12.25",
+        "amount": "73.50"
+      },
+      {
+        "description": "Stapler, heavy duty",
+        "quantity": "2",
+        "unit_price": "24.99",
+        "amount": "49.98"
+      },
+      {
+        "description": "Delivery",
+        "quantity": "1",
+        "unit_price": "15.00",
+        "amount": "15.00"
+      }
+    ],
+    "subtotal": "600.48",
+    "tax": "49.54",
+    "total": "650.02",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_02": {
+    "vendor_name": "Kestrel Freight GmbH",
+    "invoice_number": "KF-2026-0457",
+    "invoice_date": "2026-03-02",
+    "due_date": "2026-04-01",
+    "currency": "EUR",
+    "po_number": "4500091234",
+    "line_items": [
+      {
+        "description": "Seefracht Rotterdam–Hamburg (20')",
+        "quantity": "2",
+        "unit_price": "1450.00",
+        "amount": "2900.00"
+      },
+      {
+        "description": "Hafenumschlag",
+        "quantity": "2",
+        "unit_price": "185.50",
+        "amount": "371.00"
+      },
+      {
+        "description": "Dokumentengebühr",
+        "quantity": "1",
+        "unit_price": "45.00",
+        "amount": "45.00"
+      }
+    ],
+    "subtotal": "3316.00",
+    "tax": "630.04",
+    "total": "3946.04",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_03": {
+    "vendor_name": "Lumen Print & Co.",
+    "invoice_number": "LP-50913",
+    "invoice_date": "2026-02-21",
+    "due_date": "2026-03-23",
+    "currency": "GBP",
+    "po_number": "CWSS-118",
+    "line_items": [
+      {
+        "description": "Business cards (matte), 500",
+        "quantity": "4",
+        "unit_price": "18.40",
+        "amount": "73.60"
+      },
+      {
+        "description": "Roll-up banner 85x200",
+        "quantity": "2",
+        "unit_price": "64.95",
+        "amount": "129.90"
+      },
+      {
+        "description": "Flyers A5, glossy, 1000",
+        "quantity": "3",
+        "unit_price": "41.10",
+        "amount": "123.30"
+      },
+      {
+        "description": "Artwork setup",
+        "quantity": "1",
+        "unit_price": "35.00",
+        "amount": "35.00"
+      }
+    ],
+    "subtotal": "361.80",
+    "tax": "72.36",
+    "total": "434.16",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_04": {
+    "vendor_name": "Brightmoor Catering LLC",
+    "invoice_number": "BM-2209",
+    "invoice_date": "2026-03-09",
+    "due_date": null,
+    "currency": "USD",
+    "po_number": null,
+    "line_items": [
+      {
+        "description": "Executive lunch box",
+        "quantity": "40",
+        "unit_price": "14.50",
+        "amount": "580.00"
+      },
+      {
+        "description": "Coffee service (per person)",
+        "quantity": "40",
+        "unit_price": "3.25",
+        "amount": "130.00"
+      },
+      {
+        "description": "Setup & breakdown",
+        "quantity": "1",
+        "unit_price": "120.00",
+        "amount": "120.00"
+      },
+      {
+        "description": "Loyalty discount (10% of food)",
+        "quantity": null,
+        "unit_price": null,
+        "amount": "-58.00"
+      },
+      {
+        "description": "Delivery",
+        "quantity": "1",
+        "unit_price": "25.00",
+        "amount": "25.00"
+      }
+    ],
+    "subtotal": "797.00",
+    "tax": "0.00",
+    "total": "797.00",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_05": {
+    "vendor_name": "Quill & Anchor Legal Services",
+    "invoice_number": "2026-114",
+    "invoice_date": "2026-03-20",
+    "due_date": "2026-04-19",
+    "currency": "USD",
+    "po_number": null,
+    "line_items": [
+      {
+        "description": "R. Alvarez (Partner)",
+        "quantity": "3.5",
+        "unit_price": "420.00",
+        "amount": "1470.00"
+      },
+      {
+        "description": "M. Chen (Associate)",
+        "quantity": "11.25",
+        "unit_price": "260.00",
+        "amount": "2925.00"
+      },
+      {
+        "description": "Paralegal",
+        "quantity": "4.0",
+        "unit_price": "95.00",
+        "amount": "380.00"
+      },
+      {
+        "description": "Disbursements (courier)",
+        "quantity": null,
+        "unit_price": null,
+        "amount": "38.40"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": "4813.40",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_06": {
+    "vendor_name": "Tamarind IT Services Ltd.",
+    "invoice_number": "TS-8841",
+    "invoice_date": "2026-03-02",
+    "due_date": "2026-04-01",
+    "currency": "USD",
+    "po_number": "PO-77455",
+    "line_items": [
+      {
+        "description": "Managed endpoint licences (monthly)",
+        "quantity": "150",
+        "unit_price": "8.00",
+        "amount": "1200.00"
+      },
+      {
+        "description": "Onboarding workshop (day)",
+        "quantity": "2",
+        "unit_price": "900.00",
+        "amount": "1800.00"
+      },
+      {
+        "description": "Premium support add-on",
+        "quantity": "1",
+        "unit_price": "450.00",
+        "amount": "450.00"
+      }
+    ],
+    "subtotal": "3350.00",
+    "tax": "201.00",
+    "total": "3551.00",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_07": {
+    "vendor_name": "Marlow Hardware & Supply",
+    "invoice_number": "MH-30077",
+    "invoice_date": "2026-03-11",
+    "due_date": "2026-04-10",
+    "currency": "USD",
+    "po_number": "77430",
+    "line_items": [
+      {
+        "description": "Cordless drill kit",
+        "quantity": "3",
+        "unit_price": "129.00",
+        "amount": "387.00"
+      },
+      {
+        "description": "Drill bit set (29 pc)",
+        "quantity": "6",
+        "unit_price": "19.95",
+        "amount": "119.70"
+      },
+      {
+        "description": "Safety glasses, clear",
+        "quantity": "24",
+        "unit_price": "3.10",
+        "amount": "74.40"
+      },
+      {
+        "description": "Work gloves, L",
+        "quantity": "24",
+        "unit_price": "5.85",
+        "amount": "140.40"
+      },
+      {
+        "description": "Extension cord 25ft",
+        "quantity": "5",
+        "unit_price": "21.40",
+        "amount": "107.00"
+      },
+      {
+        "description": "LED work light",
+        "quantity": "4",
+        "unit_price": "34.99",
+        "amount": "139.96"
+      },
+      {
+        "description": "Freight charge",
+        "quantity": "1",
+        "unit_price": "45.00",
+        "amount": "45.00"
+      }
+    ],
+    "subtotal": "1013.46",
+    "tax": "70.94",
+    "total": "1084.40",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_08": {
+    "vendor_name": "Ostrava Print s.r.o.",
+    "invoice_number": "2026/0192",
+    "invoice_date": "2026-03-05",
+    "due_date": "2026-03-19",
+    "currency": "CZK",
+    "po_number": null,
+    "line_items": [
+      {
+        "description": "Tisk brožur A4 (ks)",
+        "quantity": "250",
+        "unit_price": "48.00",
+        "amount": "12000.00"
+      },
+      {
+        "description": "Vazba kroužková (ks)",
+        "quantity": "250",
+        "unit_price": "12.50",
+        "amount": "3125.00"
+      },
+      {
+        "description": "Doprava",
+        "quantity": "1",
+        "unit_price": "850.00",
+        "amount": "850.00"
+      }
+    ],
+    "subtotal": "15975.00",
+    "tax": "3354.75",
+    "total": "19329.75",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_09": {
+    "vendor_name": "Hartley & Sons Plumbing",
+    "invoice_number": null,
+    "invoice_date": "2026-03-12",
+    "due_date": null,
+    "currency": null,
+    "po_number": null,
+    "line_items": [
+      {
+        "description": "Labour",
+        "quantity": "3",
+        "unit_price": "85.00",
+        "amount": "255.00"
+      },
+      {
+        "description": "Parts (valve, fittings)",
+        "quantity": null,
+        "unit_price": null,
+        "amount": "62.40"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": "317.40",
+    "uncertain_fields": [],
+    "notes": ""
+  },
+  "inv_10": {
+    "vendor_name": "Fernwood Office Supply, Inc.",
+    "invoice_number": "CN-1187",
+    "invoice_date": "2026-03-28",
+    "due_date": null,
+    "currency": "USD",
+    "po_number": null,
+    "line_items": [
+      {
+        "description": "Stapler, heavy duty",
+        "quantity": "-2",
+        "unit_price": "24.99",
+        "amount": "-49.98"
+      }
+    ],
+    "subtotal": "-49.98",
+    "tax": "-4.12",
+    "total": "-54.10",
+    "uncertain_fields": [],
+    "notes": ""
+  }
+}

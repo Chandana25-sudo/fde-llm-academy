@@ -1,0 +1,15 @@
+BRIGHTMOOR CATERING LLC
+Invoice # BM-2209
+Date: March 9, 2026        Terms: Due on receipt
+Bill to: Cedarwood Shared Services - Events Dept.
+
+Item                                    Qty   Rate     Amount
+Executive lunch box                      40   14.50    580.00
+Coffee service (per person)              40    3.25    130.00
+Setup & breakdown                         1  120.00    120.00
+Loyalty discount (10% of food)                          -58.00
+Delivery                                  1   25.00     25.00
+
+Subtotal                                               797.00
+Tax (exempt - non-profit cert on file)                   0.00
+Balance due                                    USD     797.00

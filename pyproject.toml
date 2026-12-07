@@ -1,0 +1,86 @@
+[project]
+name = "fde-llm-academy"
+version = "0.1.0"
+description = "A hands-on course: Python for LLM integration, plus everything a Forward Deployed Engineer does."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # --- LLM ---
+    "anthropic>=1.0",
+    # --- data modelling / config (the Python answer to zod) ---
+    "pydantic>=2.7",
+    "pydantic-settings>=2.2",
+    "python-dotenv>=1.0",
+    # --- HTTP, retries, CLI niceties ---
+    "httpx>=0.27",
+    "tenacity>=8.2",
+    "typer>=0.12",
+    "rich>=13.7",
+    # --- serving (module 14) ---
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    # --- MCP (module 13) ---
+    "mcp>=1.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "ruff>=0.5",
+    "pyright>=1.1.370",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/academy"]
+
+[project.scripts]
+academy = "academy.cli:main"
+
+# ---------------------------------------------------------------- pytest ----
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["modules", "engagements", "tests"]
+# importlib mode lets every module folder have its own `test_exercises.py`.
+addopts = "-ra --import-mode=importlib"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "live: calls the real Claude API (needs credentials). Skipped unless you pass --run-live.",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+# ------------------------------------------------------------------ ruff ----
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+    "E501",    # line length is the formatter's job
+    "B008",    # FastAPI's Depends()/Query() in defaults is idiomatic
+    "RUF001",  # tutorial text uses arrows and typographic characters on purpose
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Lessons are scripts that teach: allow print() and "unused" demo variables.
+"modules/**/lesson_*.py" = ["F841", "B018", "SIM108", "B007"]
+"modules/**/exercises.py" = ["F841", "B018"]
+"engagements/**/lesson_*.py" = ["F841", "B018", "SIM108", "B007"]
+"engagements/**/exercises.py" = ["F841", "B018"]
+
+# --------------------------------------------------------------- pyright ----
+[tool.pyright]
+include = ["src", "modules", "engagements", "tests"]
+exclude = ["**/.venv", "**/__pycache__"]
+typeCheckingMode = "basic"
+reportMissingImports = true

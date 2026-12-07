@@ -1,0 +1,8 @@
+{
+  "name": "mermaid-check",
+  "private": true,
+  "type": "module",
+  "description": "Validates every ```mermaid block in the repo's Markdown, so GitHub never shows a red error box.",
+  "scripts": { "check": "node check.mjs" },
+  "dependencies": { "jsdom": "^25.0.0", "mermaid": "^11.0.0" }
+}

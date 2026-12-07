@@ -1,0 +1,41 @@
+# --- secrets: NEVER commit these ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.pyright/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# --- your own work in progress (optional: remove these lines if you want to commit exercises) ---
+# modules/*/exercises.py
+# engagements/*/starter/
+
+# --- node (only used by tools/mermaid-check) ---
+node_modules/
+
+# --- editors / OS ---
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# --- scratch ---
+*.sqlite
+*.sqlite3
+*.db
+tmp/
+scratch/

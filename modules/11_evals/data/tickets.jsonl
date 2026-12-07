@@ -1,0 +1,39 @@
+{"id": "b01", "input": "I was charged twice for my October invoice. Please refund one payment.", "expected": "billing", "tags": [], "split": "dev"}
+{"id": "b02", "input": "Where can I download last quarter's invoices for Globex?", "expected": "billing", "tags": [], "split": "dev"}
+{"id": "b03", "input": "Our card expired. How do I update the payment method before the next charge?", "expected": "billing", "tags": ["ambiguous"], "split": "dev"}
+{"id": "b04", "input": "refund pls", "expected": "billing", "tags": ["short"], "split": "dev"}
+{"id": "b05", "input": "Why did my plan price go up from $49 to $59 this month?", "expected": "billing", "tags": [], "split": "dev"}
+{"id": "b06", "input": "I want to cancel my subscription and get a refund for the unused months.", "expected": "billing", "tags": [], "split": "dev"}
+{"id": "b07", "input": "The app crashed during checkout and I think I was charged anyway.", "expected": "billing", "tags": ["multi_intent"], "split": "dev"}
+{"id": "b08", "input": "Me cobraron dos veces este mes, necesito un reembolso.", "expected": "billing", "tags": ["non_english"], "split": "dev"}
+{"id": "b11", "input": "Got an error on the checkout page and my card was charged twice.", "expected": "billing", "tags": ["multi_intent"], "split": "dev"}
+{"id": "b09", "input": "Invoice #4471 shows the wrong VAT number for our company.", "expected": "billing", "tags": [], "split": "holdout"}
+{"id": "b10", "input": "i was charged twice for my october invoice, please refund one payment", "expected": "billing", "tags": [], "split": "holdout"}
+{"id": "g01", "input": "The export to CSV button does nothing when I click it.", "expected": "bug", "tags": [], "split": "dev"}
+{"id": "g02", "input": "App crashes every time I open the reports page.", "expected": "bug", "tags": [], "split": "dev"}
+{"id": "g03", "input": "Dashboard shows yesterday's numbers instead of today's.", "expected": "bug", "tags": [], "split": "dev"}
+{"id": "g04", "input": "Error 500 when saving a project. Started this morning.", "expected": "bug", "tags": [], "split": "dev"}
+{"id": "g05", "input": "The login page spins forever after I enter my password.", "expected": "bug", "tags": ["multi_intent"], "split": "dev"}
+{"id": "g06", "input": "cant upload files bigger then 5mb, it just says failed", "expected": "bug", "tags": ["typo"], "split": "dev"}
+{"id": "g07", "input": "The mobile app freezes on the settings screen.", "expected": "bug", "tags": [], "split": "holdout"}
+{"id": "g08", "input": "Search returns no results even for things I know exist.", "expected": "bug", "tags": [], "split": "holdout"}
+{"id": "g09", "input": "Graphs overlap on small screens.", "expected": "bug", "tags": ["short"], "split": "holdout"}
+{"id": "h01", "input": "How do I add a teammate to my workspace?", "expected": "how_to", "tags": [], "split": "dev"}
+{"id": "h02", "input": "Can I schedule a report to be emailed every Monday?", "expected": "how_to", "tags": [], "split": "dev"}
+{"id": "h03", "input": "What's the way to export data to Excel?", "expected": "how_to", "tags": [], "split": "dev"}
+{"id": "h04", "input": "how to change the language of the dashboard", "expected": "how_to", "tags": ["short"], "split": "dev"}
+{"id": "h05", "input": "Is there an API for pulling usage data? I could not find any docs.", "expected": "how_to", "tags": [], "split": "holdout"}
+{"id": "h06", "input": "Where do I find the setting to turn off email notifications?", "expected": "how_to", "tags": [], "split": "holdout"}
+{"id": "h07", "input": "How do I read the usage chart on the home page?", "expected": "how_to", "tags": [], "split": "holdout"}
+{"id": "a01", "input": "I forgot my password and the reset email never arrives.", "expected": "account", "tags": [], "split": "dev"}
+{"id": "a02", "input": "Please delete my account and all my data.", "expected": "account", "tags": [], "split": "dev"}
+{"id": "a03", "input": "Our admin left the company. How do we transfer ownership of the workspace?", "expected": "account", "tags": ["keyword_trap"], "split": "dev"}
+{"id": "a04", "input": "I'm locked out after too many login attempts.", "expected": "account", "tags": [], "split": "dev"}
+{"id": "a05", "input": "Can you change the email address on my profile to ops@globex.example?", "expected": "account", "tags": [], "split": "dev"}
+{"id": "a06", "input": "my 2fa codes dont work on my new phone", "expected": "account", "tags": ["typo"], "split": "holdout"}
+{"id": "a07", "input": "Someone else seems to be logged in to my account.", "expected": "account", "tags": [], "split": "holdout"}
+{"id": "a08", "input": "No puedo iniciar sesi\u00f3n, olvid\u00e9 mi contrase\u00f1a.", "expected": "account", "tags": ["non_english"], "split": "holdout"}
+{"id": "o01", "input": "Do you have a partner program for agencies?", "expected": "other", "tags": [], "split": "dev"}
+{"id": "o02", "input": "Thanks, the last fix worked great!", "expected": "other", "tags": ["short"], "split": "holdout"}
+{"id": "o03", "input": "Are you hiring support engineers?", "expected": "other", "tags": [], "split": "holdout"}
+{"id": "o04", "input": "Just testing", "expected": "other", "tags": ["short"], "split": "dev"}

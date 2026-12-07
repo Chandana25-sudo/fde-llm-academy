@@ -1,0 +1,21 @@
+Kestrel Freight GmbH
+Hafenstraße 12 · 20457 Hamburg · Deutschland
+USt-IdNr. DE812345678
+
+RECHNUNG / INVOICE
+Rechnungsnummer:   KF-2026-0457
+Rechnungsdatum:    02.03.2026
+Fälligkeitsdatum:  01.04.2026
+Ihre Bestellung:   4500091234
+Kunde:             Cedarwood Shared Services
+
+Pos. Beschreibung                          Menge   Einzelpreis       Betrag
+1    Seefracht Rotterdam–Hamburg (20')        2     1.450,00      2.900,00
+2    Hafenumschlag                            2       185,50        371,00
+3    Dokumentengebühr                         1        45,00         45,00
+
+Zwischensumme (netto)                                          3.316,00 EUR
+MwSt 19 %                                                        630,04 EUR
+Gesamtbetrag                                                   3.946,04 EUR
+
+Zahlbar innerhalb von 30 Tagen ohne Abzug.

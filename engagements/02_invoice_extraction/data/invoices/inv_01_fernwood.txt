@@ -1,0 +1,22 @@
+FERNWOOD OFFICE SUPPLY, INC.
+214 Alder Street, Springfield, OR 97477
+Tel (541) 555-0114  |  accounts@fernwood-supply.example
+
+INVOICE                                  Invoice No: FW-20318
+                                         Invoice Date: 03/14/2026
+Bill To:                                 Due Date: 04/13/2026
+Cedarwood Shared Services                PO Number: PO-77412
+Attn: Accounts Payable                   Terms: Net 30
+
+Qty  Description                        Unit Price      Amount
+---  ---------------------------------  ----------  ----------
+ 12  Copy paper, 500 sh (case)               38.50      462.00
+  6  Ballpoint pens, box of 50               12.25       73.50
+  2  Stapler, heavy duty                     24.99       49.98
+  1  Delivery                                15.00       15.00
+
+                                       Subtotal         600.48
+                                       Tax (8.25%)       49.54
+                                       TOTAL USD        650.02
+
+Thank you for your business!

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  course:
+    name: Course health (lint, types, solutions pass, stubs fail, lessons run)
+    runs-on: ubuntu-latest
+    env:
+      ACADEMY_MODE: offline        # CI never calls the real API
+      NO_COLOR: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install
+        run: uv sync --locked
+      - name: Lint
+        run: make lint
+      - name: Type check
+        run: make typecheck
+      - name: Tests for the academy package itself
+        run: uv run pytest tests -q
+      - name: Verify the course (what `make verify` runs)
+        run: make verify
+
+  mermaid:
+    name: Mermaid diagrams parse
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check every ```mermaid block
+        run: make mermaid

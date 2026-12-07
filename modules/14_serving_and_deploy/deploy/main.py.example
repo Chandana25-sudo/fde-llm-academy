@@ -1,0 +1,24 @@
+"""src/ask_service/main.py -- the entrypoint that `uvicorn ask_service.main:app` imports.
+
+(This is a TEMPLATE for the customer's repo: the course ships create_app() in exercises.py /
+solutions.py; in a real repo you would put it in src/ask_service/app.py and import it here.)
+
+Everything environment-specific happens HERE, once, at import time -- so a bad environment fails
+the container at boot, before the load balancer ever sends it traffic.
+"""
+
+import os
+
+import anthropic
+
+from ask_service.app import create_app, load_settings
+
+settings = load_settings(os.environ)  # raises ConfigError with a clear message if misconfigured
+
+client = anthropic.Anthropic(
+    api_key=settings.anthropic_api_key.get_secret_value(),
+    timeout=30.0,  # seconds; the default of 10 minutes is far too long for a web request
+    max_retries=2,  # the SDK's built-in retry (429 / 5xx / network). Do not add another loop.
+)
+
+app = create_app(client, settings)

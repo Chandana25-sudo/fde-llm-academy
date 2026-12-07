@@ -1,0 +1,11 @@
+FERNWOOD OFFICE SUPPLY, INC.
+CREDIT NOTE   CN-1187
+Date: 03/28/2026   Re: Invoice FW-20318
+Reason: returned items (damaged on arrival)
+
+Qty  Description                Unit Price       Amount
+ -2  Stapler, heavy duty            24.99       (49.98)
+
+Subtotal                                         (49.98)
+Tax (8.25%)                                       (4.12)
+TOTAL CREDIT USD                                 (54.10)

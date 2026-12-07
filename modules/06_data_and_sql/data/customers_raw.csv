@@ -1,0 +1,19 @@
+﻿Customer ID,Full Name,E-mail,Phone,Signup Date,Plan,ARR
+C-1001,Dana O'Neil,dana.oneil@example.com,(415) 555-0101,2023-03-05,Pro,"$12,000.00"
+c-1002,  Marcus   Webb ,Marcus.Webb@Example.COM,415.555.0102,03/17/2023,PRO,"$8,400"
+C-1003,Aiko Tanaka,aiko.tanaka@example.test,+1 415 555 0103 ext. 22,"Mar 9, 2023",Enterprise,"$120,000.50"
+C-1004,Sofia Marín,sofia.marin@example.com,1-415-555-0104,2023-04-01,free,0
+C-1005,Zoë Lindqvist,zoe.lindqvist@example.org,+44 20 7946 0105,5 May 2023,Professional,"€1.234,56"
+C-1006,Omar Haddad,,415 555 0106,2023-06-30,Pro,"$3,000"
+C-1007,Priya Raman,priya.raman@example.com,call after 5pm,06/31/2023,Pro,"1,200"
+C-1008,Lena Fischer,lena.fischer@example.net,555-0108,2023-07-04,gold,n/a
+C-1001,Dana O'Neil,Dana.ONeil@example.com,,2023-03-05,Pro,"$12,000.00"
+C-1009,Tomás Rivera,tomas.rivera@example.com,(415) 555-0109,2023-08-12,Enterprise,(500.00)
+C-1010,  ,ghost@example.com,415-555-0110,2023-09-01,Free,0
+C-1011,Hana Kobayashi,hana.kobayashi@example.test,415 555 0111,2023-10-10,Pro,$600
+C-1012,Marcus Webb,marcus.webb@example.com,(415) 555-0102,2023-03-17,Pro,"$8,400.00"
+C-1013,Ivan Petrov,ivan.petrov@example.com
+C-1014,Noor​ Hassan,noor.hassan@example.org,+1 (415) 555-0114,2023-11-02,ent,USD 45000
+C-1015,Jonas Berg,JONAS.BERG@EXAMPLE.NET,415-555-0115,12 Dec 2023,trial,0.00
+C-1016,Mei Chen,mei.chen@example.com,4155550116,2024-01-08T09:30:00Z,Pro,"$2,500"
+C-1017,Amara Okafor,amara.okafor@example.test,415 555 0117 x9,01/22/2024,Pro,"1.800,00 €"
