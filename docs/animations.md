@@ -146,6 +146,54 @@ Each one loops forever; the numbered list under it is the same story in text.
 4. Both look like valid data. Only the gold set, and a sample audit, will find them.
 5. The sums still add up. Add a rule where you can, and measure the rest.
 
+## `engagements/03_policy_qa`
+
+### Checking a citation without asking the model
+
+![Checking a citation without asking the model](../engagements/03_policy_qa/assets/e03-citation-check.svg)
+
+1. The reply cites two labels and brings a quote for each source it cites.
+2. A bracket group counts only if every item looks like S plus digits.
+3. Only S1 and S2 were ever offered to the model.
+4. S9 was invented: the answer cannot be trusted.
+5. Whitespace and case are ignored, the words must be exact.
+6. The quote really is a sentence of clause TRV-2.3.
+7. One failed check is enough. The model is never asked to grade itself.
+8. The employee sees 'I could not find this' and who to ask. Never the unverified text.
+
+### Do we need embeddings yet? Let the misses decide
+
+![Do we need embeddings yet? Let the misses decide](../engagements/03_policy_qa/assets/e03-embeddings-decision.svg)
+
+1. Every answerable question whose evidence was not retrieved becomes a miss to explain.
+2. No word in common with the clause: keyword search can never find it.
+3. Some words match but other chunks scored higher: the search can still be fixed.
+4. When gaps are a real share of real questions, or users switch language, embeddings pay for themselves.
+5. Smaller chunks, a stemmer, a different k or threshold: cheap, and measured by the same eval.
+
+### Five ways a question can end
+
+![Five ways a question can end](../engagements/03_policy_qa/assets/e03-ways-to-answer.svg)
+
+1. The library has nothing about it: the cheapest and safest refusal, decided before any model call.
+2. The sources were shown and the model said they do not answer it. We keep the cost, show the refusal.
+3. The model answered, but code could not verify it. Paid for, thrown away, replaced by a refusal.
+4. The reply was unusable. The employee still gets an honest refusal, and the problem is logged.
+5. The only path that shows the model's words, with clause ids the employee can look up.
+
+### Policy Q&A: find the clause, answer from it, or say so
+
+![Policy Q&A: find the clause, answer from it, or say so](../engagements/03_policy_qa/assets/e03-architecture.svg)
+
+1. The employee's question is matched against the policy chunks by keyword.
+2. The best few chunks that score high enough become numbered sources.
+3. Sources, question, then our reminder last. Everything is escaped as data.
+4. Claude answers in a schema: an answer with [S1] labels, plus an exact quote per source.
+5. Every label exists and every quote is really in its source: the answer may go out.
+6. Nothing scored high enough: no model call at all, and no cost.
+7. The model itself says the sources do not answer it.
+8. A made-up label or a paraphrased quote: the answer is paid for, then thrown away.
+
 ## `fde`
 
 ### A 30 / 60 / 90 day plan to become hireable
